@@ -49,6 +49,3 @@ And follow the documentation_ to learn how to use it.
 
 .. _documentation: https://docs.scrapy.org/en/latest/
 
-If you wish to contribute, see Contributing_.
-
-.. _Contributing: https://docs.scrapy.org/en/master/contributing.html
